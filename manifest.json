@@ -1,0 +1,9 @@
+{
+  "author": "Muse",
+  "description": "A gallery for your Movie and Series notes. Each card shows a poster and the note's own properties underneath. The New button creates a new note with its properties ready to fill in; the gallery never edits or deletes an existing note.",
+  "id": "movies-series-gallery",
+  "isDesktopOnly": false,
+  "minAppVersion": "1.0.0",
+  "name": "Movies & Series Gallery",
+  "version": "1.9.1"
+}
